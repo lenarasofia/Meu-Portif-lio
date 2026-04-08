@@ -1,0 +1,42 @@
+/*alterando as cores e fonte de fundo/texto */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(168, 214, 172);
+    color: rgb(9, 46, 34);
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: rgb(54, 87, 76);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px 0;
+}
+/*Centralizando o conteúdo e adicionando margens*/
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+img {
+    border-radius: 50%;
+    margin-top: 20px;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgb(7, 47, 34);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+   background-color: antiquewhite;
+}
